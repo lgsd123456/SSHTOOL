@@ -1,0 +1,17 @@
+﻿## .NET build output
+bin/
+obj/
+
+## IDE
+.vs/
+.idea/
+*.user
+
+## logs
+*.log
+
+## backups and test output
+_backup/
+_build_check/
+tests/**/bin/
+tests/**/obj/
